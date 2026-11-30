@@ -12,7 +12,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"文件与 Data URL 互转","description":"将文件编码为 Base64 Data URL，或解码 Data URL 并下载文件。","inLanguage":"zh-CN","applicationCategory":"DeveloperApplication","operatingSystem":"Web","isAccessibleForFree":true,"url":"https://hiqishen.github.io/tooldock/tools/data-url/"}</script>
 <script type="application/json" id="saved-aliases">{"json-formatter":"data-converter","json-csv":"data-converter","json-yaml":"data-converter","json-lines":"data-converter","sql-insert-generator":"data-converter","csv-inspector":"data-converter","base64":"text-codec","url-codec":"text-codec","unicode":"text-codec","timestamp":"date-time","time-diff":"date-time","date-add":"date-time","text-diff":"diff","json-diff":"diff","text-stats":"text-cleanup","text-dedupe":"text-cleanup","text-lines":"text-cleanup","case-convert":"text-cleanup","text-replace":"text-cleanup","file-data-url":"data-url","data-url-file":"data-url","hash":"digest","file-hash":"digest"}</script>
 <script type="module" src="../../assets/site-3WFWYISV.js"></script>
-<script type="module" src="../../assets/workspace-AEWEC5H6.js"></script>
+<script type="module" src="../../assets/workspace-UB2CRHNP.js"></script>
 </head>
 <body data-page="tool" data-root="../../" data-category="files">
 <a class="skip" href="#main">跳到主要内容</a>
@@ -25,7 +25,29 @@
   <div class="tool-heading"><span class="tool-icon large tint-files"><svg aria-hidden="true" width="29" height="29" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M12 12v6"/><path d="m15 15-3-3-3 3"/></svg></span><div><h1>文件与 Data URL 互转</h1><p>将文件编码为 Base64 Data URL，或解码 Data URL 并下载文件。</p></div><button class="button subtle detail-star" type="button" data-fav="data-url" data-name="文件与 Data URL 互转" aria-pressed="false" aria-label="收藏文件与 Data URL 互转" title="收藏文件与 Data URL 互转"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><span data-star-label>收藏工具</span></button></div>
   <section id="workspace" class="workspace" data-id="data-url" data-group="files" data-presets="{&quot;file-data-url&quot;:{&quot;direction&quot;:&quot;encode&quot;},&quot;data-url-file&quot;:{&quot;direction&quot;:&quot;decode&quot;}}" data-worker="../../assets/worker-GEECCNHN.js" aria-label="输入和结果">
 
-    <form class="work-panel input-panel" id="tool-form" autocomplete="off">
+    <form class="work-panel input-panel" id="tool-form" method="dialog" autocomplete="off"><script>
+{
+  const form = document.currentScript.parentElement;
+  function queue(action) {
+    form.dataset.pendingAction = action;
+    const status = document.querySelector('[data-run-status]');
+    if (status) status.textContent = '正在加载工具…';
+  }
+  form.onsubmit = event => { event.preventDefault(); queue('run'); };
+  form.onclick = event => { if (event.target.closest('[data-example]')) queue('example'); };
+  form.oninput = event => { if (event.target.name) event.target.dataset.earlyEdit = ''; };
+  form.onkeydown = event => {
+    if ((event.ctrlKey || event.metaKey) && event.key === 'Enter' && !event.isComposing) {
+      event.preventDefault();
+      queue('run');
+    }
+  };
+  form.onreset = () => {
+    delete form.dataset.pendingAction;
+    for (const field of form.querySelectorAll('[data-early-edit]')) delete field.dataset.earlyEdit;
+  };
+}
+</script>
       <div class="panel-head"><h2><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m7 11 2-2-2-2"/><path d="M11 13h4"/><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/></svg> 输入</h2><div class="panel-tools"><button type="button" class="small-action" data-example><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2"/><path d="M6.453 15h11.094"/><path d="M8.5 2h7"/></svg> 运行示例</button></div></div>
       <div class="panel-body"><div class="fields"><div class="field"><label for="field-direction">转换方向</label><div class="select-wrap"><select id="field-direction" name="direction"><option value="encode" selected>文件转 Data URL</option><option value="decode">Data URL 转文件</option></select><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></div></div><div class="field file-field" data-when="{&quot;direction&quot;:&quot;encode&quot;}"><label for="field-file">文件</label><label class="file-picker" for="field-file"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M12 12v6"/><path d="m15 15-3-3-3 3"/></svg><strong data-file-name>选择本地文件</strong><input id="field-file" name="file" type="file"  ></label></div><div class="field field-area" data-when="{&quot;direction&quot;:&quot;decode&quot;}" hidden><label for="field-url">Data URL</label><textarea id="field-url" name="url" disabled rows="6" spellcheck="false" placeholder="data:text/plain;base64,SGVsbG8="></textarea></div><div class="field" data-when="{&quot;direction&quot;:&quot;decode&quot;}" hidden><label for="field-name">下载文件名（可选）</label><input id="field-name" name="name" disabled type="text" value="" placeholder="decoded.txt" spellcheck="false" autocomplete="off"></div></div></div>
       <div class="panel-actions"><button class="button primary" type="submit" title="Ctrl / ⌘ + Enter"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 20 12 6 21 6 3"/></svg> <span data-action-name>转换</span></button><button class="button plain" type="reset">清空</button><button class="small-action" type="button" data-cancel hidden>停止运行</button></div>
