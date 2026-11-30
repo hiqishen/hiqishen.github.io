@@ -7,37 +7,21 @@
   <url><loc>https://hiqishen.github.io/tooldock/categories/time/</loc></url>
   <url><loc>https://hiqishen.github.io/tooldock/categories/text/</loc></url>
   <url><loc>https://hiqishen.github.io/tooldock/categories/files/</loc></url>
-  <url><loc>https://hiqishen.github.io/tooldock/tools/json-formatter/</loc></url>
-  <url><loc>https://hiqishen.github.io/tooldock/tools/timestamp/</loc></url>
+  <url><loc>https://hiqishen.github.io/tooldock/tools/data-converter/</loc></url>
+  <url><loc>https://hiqishen.github.io/tooldock/tools/date-time/</loc></url>
   <url><loc>https://hiqishen.github.io/tooldock/tools/regex-tester/</loc></url>
-  <url><loc>https://hiqishen.github.io/tooldock/tools/base64/</loc></url>
+  <url><loc>https://hiqishen.github.io/tooldock/tools/text-codec/</loc></url>
   <url><loc>https://hiqishen.github.io/tooldock/tools/sql-formatter/</loc></url>
-  <url><loc>https://hiqishen.github.io/tooldock/tools/file-hash/</loc></url>
-  <url><loc>https://hiqishen.github.io/tooldock/tools/json-csv/</loc></url>
+  <url><loc>https://hiqishen.github.io/tooldock/tools/digest/</loc></url>
+  <url><loc>https://hiqishen.github.io/tooldock/tools/text-cleanup/</loc></url>
   <url><loc>https://hiqishen.github.io/tooldock/tools/javascript-analyzer/</loc></url>
   <url><loc>https://hiqishen.github.io/tooldock/tools/uuid/</loc></url>
-  <url><loc>https://hiqishen.github.io/tooldock/tools/text-diff/</loc></url>
-  <url><loc>https://hiqishen.github.io/tooldock/tools/url-codec/</loc></url>
+  <url><loc>https://hiqishen.github.io/tooldock/tools/diff/</loc></url>
+  <url><loc>https://hiqishen.github.io/tooldock/tools/data-url/</loc></url>
   <url><loc>https://hiqishen.github.io/tooldock/tools/image-resize/</loc></url>
-  <url><loc>https://hiqishen.github.io/tooldock/tools/json-yaml/</loc></url>
-  <url><loc>https://hiqishen.github.io/tooldock/tools/json-lines/</loc></url>
-  <url><loc>https://hiqishen.github.io/tooldock/tools/sql-insert-generator/</loc></url>
   <url><loc>https://hiqishen.github.io/tooldock/tools/json-pointer/</loc></url>
-  <url><loc>https://hiqishen.github.io/tooldock/tools/csv-inspector/</loc></url>
-  <url><loc>https://hiqishen.github.io/tooldock/tools/json-diff/</loc></url>
   <url><loc>https://hiqishen.github.io/tooldock/tools/radix-converter/</loc></url>
   <url><loc>https://hiqishen.github.io/tooldock/tools/url-parser/</loc></url>
   <url><loc>https://hiqishen.github.io/tooldock/tools/color-converter/</loc></url>
-  <url><loc>https://hiqishen.github.io/tooldock/tools/unicode/</loc></url>
-  <url><loc>https://hiqishen.github.io/tooldock/tools/hash/</loc></url>
-  <url><loc>https://hiqishen.github.io/tooldock/tools/time-diff/</loc></url>
-  <url><loc>https://hiqishen.github.io/tooldock/tools/date-add/</loc></url>
-  <url><loc>https://hiqishen.github.io/tooldock/tools/file-data-url/</loc></url>
-  <url><loc>https://hiqishen.github.io/tooldock/tools/data-url-file/</loc></url>
   <url><loc>https://hiqishen.github.io/tooldock/tools/merge-text-files/</loc></url>
-  <url><loc>https://hiqishen.github.io/tooldock/tools/text-stats/</loc></url>
-  <url><loc>https://hiqishen.github.io/tooldock/tools/text-dedupe/</loc></url>
-  <url><loc>https://hiqishen.github.io/tooldock/tools/text-lines/</loc></url>
-  <url><loc>https://hiqishen.github.io/tooldock/tools/case-convert/</loc></url>
-  <url><loc>https://hiqishen.github.io/tooldock/tools/text-replace/</loc></url>
 </urlset>
