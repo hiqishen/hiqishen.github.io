@@ -1,1 +1,0 @@
-function s(e){return Object.fromEntries(e.map(r=>r.type==="file"?[r.key,r.multiple?[]:null]:[r.key,r.value??r.options?.[0]?.value??""]))}function y(e,r){return e?(Array.isArray(e)?e:[e]).some(a=>Object.entries(a).every(([u,t])=>Array.isArray(t)?t.includes(r[u]):r[u]===t)):!0}export{s as a,y as b};
